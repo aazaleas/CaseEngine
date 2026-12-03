@@ -1,0 +1,38 @@
+<template>
+    <div class="slds-text-align_center title">Order Cancellation Summary</div>
+
+        <div class="centered-card">
+            <div class="container-box">
+                <div class="grey-background">
+                    <div class="slds-p-around_medium">
+                        <div class="slds-grid slds-wrap">
+                            <div class="slds-col slds-size_1-of-2 slds-text-align_left">Order Details:</div>
+                            <div class="slds-col slds-size_1-of-2 slds-text-align_right">Billing Account Number#: {ban}</div>
+                        </div>
+                        <div class="slds-text-align_right">Order#: {orderNumber}</div>
+                    </div>
+                </div>
+
+                <div class="slds-p-around_medium">
+                    <div class="slds-text-align_left"><b>This order has been cancelled</b></div>
+                    <div class="slds-text-align_left">{itemSummary}</div>
+
+                    <div class="slds-p-around_medium">
+                        <div class="read-aloud-box">
+                            <lightning-button variant="base" label="Read Aloud to Customer" onclick={handleReadAloud1} class="slds-m-left_x-small custom-button"></lightning-button>
+                            <p class="read-aloud-text">{readAloudText1}</p>
+                        </div>
+                    </div>
+                    <div class="slds-p-around_medium">
+                        <div class="read-aloud-box">
+                            <lightning-button variant="base" label="Read Aloud to Customer" onclick={handleReadAloud2} class="slds-m-left_x-small custom-button"></lightning-button>
+                            <p class="read-aloud-text">{readAloudText2}</p>
+                        </div>
+                    </div>
+                </div>    
+            </div>
+            <div class="buttons-container">
+                <lightning-button variant="brand" label="Close" onclick={handleClose}></lightning-button>
+            </div>
+        </div>
+</template>

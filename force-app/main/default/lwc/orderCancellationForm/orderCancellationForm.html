@@ -1,0 +1,17 @@
+<template>
+    <div class="container">
+        <lightning-card title="Cancel Order">
+            <div class="slds-p-around_medium">
+                <div class="custom-container">
+                    <div class="input-box">
+                        <lightning-input label="Account Number" placeholder="Enter Account Number" value={ban} onblur={handleChange} variant="label-hidden"></lightning-input>
+                        <div class="slds-text-color_error">{errorMsg}</div>
+                    </div>
+                    <div class="search-button">
+                        <lightning-button variant="brand" label="Search" onclick={handleSearch} class="slds-m-left_x-small orders-button"></lightning-button>
+                    </div>
+                </div>
+            </div>
+        </lightning-card>
+    </div>
+</template>

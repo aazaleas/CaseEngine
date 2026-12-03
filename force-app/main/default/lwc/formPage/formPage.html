@@ -1,0 +1,39 @@
+<template>
+    <lightning-card title="Account and Contact Form">
+        <div class="slds-p-around_medium">
+
+            <h2>Enter Account Details:</h2>
+            <lightning-input label="Account Name" value={name} onblur={requiredInput}></lightning-input>
+            <div if:true={isNameEmpty} class="slds-text-color_error">Required field is empty</div>
+            <lightning-input label="Account Website" value={website}></lightning-input>
+
+            <br>
+            <h2>Enter Contact Details:</h2>
+            <lightning-input label="Contact First Name" value={firstName} onblur={requiredInput}></lightning-input>
+            <div if:true={isFirstNameEmpty} class="slds-text-color_error">Required field is empty</div>
+            <lightning-input label="Contact Last Name" value={lastName} onblur={requiredInput}></lightning-input>
+            <div if:true={isLastNameEmpty} class="slds-text-color_error">Required field is empty</div>
+            <lightning-input type="email" label="Contact Email" value={email} onblur={requiredInput}></lightning-input>
+            <lightning-input type="tel" label="Contact Phone Number" value={phone}></lightning-input>
+
+            <br>
+            <!-- <lightning-input type="file" accept=".xlsx, .xls, .csv, .png, .doc, .docx, .pdf" label="Upload File:" onuploadfinished={handleUploadFinished}></lightning-input>
+            <div if:true={filename}> {filename} </div> -->
+            <!-- <lightning-file-upload label="Upload File:" name="fileUploader" accept={acceptedFormats} record-id={recordId} 
+            onuploadfinished={handleUploadFinished}></lightning-file-upload>
+            <div if:true={uploadFileName}> {uploadFileName} </div> -->
+
+            <lightning-input type="file" accept=".xlsx, .xls, .csv, .png, .doc, .docx, .pdf"
+            label="Attachment" onchange={openfileUpload}></lightning-input>
+            <div if:true={fileData}> {fileData.filename} </div>
+
+            
+        </div>
+
+        <div class="slds-p-around_medium">
+            <lightning-button label="Save" onclick={handleSave}></lightning-button>
+            <lightning-button label="Save and New" onclick={handleSaveAndNew}></lightning-button>
+            <lightning-button label="Cancel" onclick={handleCancel}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

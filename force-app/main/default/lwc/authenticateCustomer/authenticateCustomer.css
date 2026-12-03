@@ -1,0 +1,10 @@
+.info{
+	background-color : #6e6c69;
+}
+
+.main-container{
+	background-color: white;
+	border: solid 1px gray;
+	border-radius: 5px;
+	box-shadow: black;
+}

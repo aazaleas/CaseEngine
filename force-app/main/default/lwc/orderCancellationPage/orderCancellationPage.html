@@ -1,0 +1,43 @@
+<template>
+    <div class="slds-text-align_center title">Cancel Order</div>
+    <div class="centered-card">
+        <div class="container-box">
+            <div class="grey-background">
+                <div class="slds-p-around_medium">
+                    <div class="slds-grid slds-wrap">
+                        <div class="slds-col slds-size_1-of-2 slds-text-align_left">Order Details:</div>
+                        <div class="slds-col slds-size_1-of-2 slds-text-align_right">Billing Account Number#: {ban}</div>
+                    </div>
+                    <div class="slds-text-align_right">Order#: {orderNumber}</div>
+                </div>
+            </div>
+
+            <div class="slds-p-around_medium">
+                <div class="slds-text-align_left item-name">{itemName}</div>
+                <div class="slds-text-align_left">{itemDesc}</div>
+                <hr>
+                <div class="slds-grid slds-wrap">
+                    <div class="slds-col slds-size_1-of-2 slds-text-align_left">Total pre-payment amount on file for the customer</div>
+                    <div class="slds-col slds-size_1-of-2 slds-text-align_right"><b>${preAmount}</b></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-box">
+            <div class="grey-background">
+                <div class="slds-p-around_medium">
+                    <div class="slds-text-align_left">Order Cancellation Details:</div>
+                </div>
+            </div>
+            <div class="slds-p-around_medium">
+                <lightning-combobox label="Reason of Cancellation" value={selectedReason} required options={reasonOptions} onchange={handleReasonChange} class="custom-combobox"></lightning-combobox>
+                <div class="slds-text-align_left">The AT&T order is set to be cancelled today: <strong class="">{formattedDate}</strong></div>
+            </div>
+        </div>
+
+        <div class="buttons-container">
+            <lightning-button variant="neutral" label="Cancel" onclick={handleCancel}></lightning-button>
+            <lightning-button variant="brand" label="Submit" onclick={handleSubmit} disabled={isSubmitDisabled}></lightning-button>
+        </div>
+    </div>
+</template>

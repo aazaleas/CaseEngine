@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Create Account and Contact">
+        <!-- Account Input Fields -->
+        <lightning-input label="Account Name" value={accountName} onchange={handleInputChange}></lightning-input>
+        <lightning-input label="Account Website" value={website} onchange={handleInputChange}></lightning-input>
+        
+        <!-- Contact Input Fields -->
+        <lightning-input label="Contact First Name" value={firstName} onchange={handleInputChange}></lightning-input>
+        <lightning-input label="Contact Last Name" value={lastName} onchange={handleInputChange}></lightning-input>
+        <lightning-input label="Email" value={email} onchange={handleInputChange}></lightning-input>
+        <lightning-input label="Phone Number" value={phone} onchange={handleInputChange}></lightning-input>
+
+        <!-- Action Buttons -->
+        <lightning-button variant="success" label="Save" onclick={handleSave}></lightning-button>
+        <lightning-button variant="success" label="Save and New" onclick={handleSaveAndNew}></lightning-button>
+        <lightning-button variant="destructive" label="Cancel" onclick={handleCancel}></lightning-button>
+    </lightning-card>
+</template>

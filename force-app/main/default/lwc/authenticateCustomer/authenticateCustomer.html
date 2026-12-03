@@ -1,0 +1,27 @@
+<template>
+
+	<div class="slds-grid slds-grid_vertical slds-var-p-around_small slds-align_absolute-center main-container">
+		<div class="slds-text-heading_medium slds-align_absolute-center slds-text-heading_medium">
+			<strong>Authenticate the Customer</strong>
+		</div>
+		<div class="info">
+			<lightning-icon class="white-utility-icon" style="color: white;" size="small" icon-name="utility:info" alternative-text="Doc image"></lightning-icon>
+            <p class="slds-text-color_inverse">Authentication to be completed using both SMS and email for One-Time Pin (OTP) or using Push Notifications.</p>
+		</div>
+		<div class="slds-grid_vertical-align-center">
+			<lightning-input class="slds-size_2-of-2 slds-m-bottom_x-small" type="text" label="Account"
+				data-id="account" value={account}></lightning-input>
+			<lightning-combobox class="slds-size_2-of-2 slds-m-bottom_x-large" label="Authentication Type"
+				value={authenticationType} placeholder="Select One" options={authenticationOption}
+				onchange={handleValueChange}>
+			</lightning-combobox>
+		</div>
+		<div class="slds-m-bottom_xx-large slds-m-left_xxx-small">
+			<lightning-button class="slds-m-right_small" onclick={handleCancel} variant="neutral" label="Cancel">
+			</lightning-button>
+			<lightning-button variant="brand" label="Update" disabled={isButtonDisabled} onclick={handleUpdate}>
+			</lightning-button>
+		</div>
+	</div>
+
+</template>

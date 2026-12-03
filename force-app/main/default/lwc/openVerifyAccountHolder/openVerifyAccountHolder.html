@@ -1,0 +1,8 @@
+<template>
+	<div if:true={showModalLink} class="container-bg">
+		<a href="#" id="modalLink" onclick={handleClick}>Open Modal Link</a>
+	</div>
+	<div if:true={showAuthenticate} >
+		<c-authenticate-customer onsubmit={handleSubmit}></c-authenticate-customer>
+	</div>
+</template>

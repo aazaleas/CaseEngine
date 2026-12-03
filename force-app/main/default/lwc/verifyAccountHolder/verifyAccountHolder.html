@@ -1,0 +1,19 @@
+<template>
+	<div class="main-container">
+		<lightning-modal-header label="Verify Account Holder"></lightning-modal-header>
+		<lightning-modal-body>
+			<div class="slds-text-heading_small">To verify the account holder, enter the last four digits of their SSN
+			</div>
+			<lightning-input type="password" variant="standard" name="SSN" label="Last four SSN Digits"
+				placeholder="Enter SSN" maxlength="4" onchange={handleValueChange} formatter="password">
+			</lightning-input>
+		</lightning-modal-body>
+		<lightning-modal-footer>
+			<lightning-button variant="neutral" label="Cancel" class="slds-m-right_small" onclick={handleCancel}>
+			</lightning-button>
+			<lightning-button variant="brand" label="Confirm" class="slds-m-right_small" onclick={handleSubmit}
+				disabled={isButtonDisabled}>
+			</lightning-button>
+		</lightning-modal-footer>
+	</div>
+</template>

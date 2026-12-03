@@ -1,0 +1,12 @@
+.custom-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.input-box {
+    width: 80%;
+}
+
+.search-button {
+    width: 20%;
+}

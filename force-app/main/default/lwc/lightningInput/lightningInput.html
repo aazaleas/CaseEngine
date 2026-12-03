@@ -1,0 +1,10 @@
+<template>
+	<div>
+		<!-- <lightning-spinner alternative-text="Loading" size="xx-small"></lightning-spinner> -->
+		<lightning-input type="password" variant="standard" name="SSN" class="ssnInput" label="Last four SSN Digits"
+			placeholder="Enter SSN" maxlength="4" onchange={handleValueChange} formatter="password">
+		</lightning-input>
+		<lightning-input type="text" variant="standard" class="ssnInput" onchange={handleChange}
+			label="Error CSS using setCustomValidity" placeholder="Let it spin"></lightning-input>
+	</div>
+</template>
